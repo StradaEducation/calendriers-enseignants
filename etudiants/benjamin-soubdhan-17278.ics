@@ -10,10 +10,20 @@ BEGIN:VEVENT
 SUMMARY:17h00 - 18h00\nLive : Mot de la prépa
 DTSTART;TZID=Europe/Paris:20261201T170000
 DTEND;TZID=Europe/Paris:20261201T180000
-DTSTAMP:20261215T154224Z
+DTSTAMP:20261216T095150Z
 UID:655c37ac438af7ab4ff25da5e9ef23a2@strada-education.fr
 DESCRIPTION:mardi 1 décembre ⋅ 17h00 à 18h00\nTitre : Mot de la prépa
   - Phase anticipée\nLieu : Live\nProfesseur : Capucine Toset
+LOCATION:Live (en ligne)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:18h00 - 19h30\nLive : Note de synthèse
+DTSTART;TZID=Europe/Paris:20270112T180000
+DTEND;TZID=Europe/Paris:20270112T193000
+DTSTAMP:20261216T095150Z
+UID:feba706aac150db244d62936e869aeef@strada-education.fr
+DESCRIPTION:mardi 12 janvier ⋅ 18h00 à 19h30\nTitre : Séance inaugural
+ e\nLieu : Live\nProfesseur : Mathieu Violette
 LOCATION:Live (en ligne)
 END:VEVENT
 END:VCALENDAR
