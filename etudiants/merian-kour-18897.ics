@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Strada Education//Planning étudiant//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Planning - Merian KOUR
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+SUMMARY:17h00 - 18h00\nLive : Mot de la prépa
+DTSTART;TZID=Europe/Paris:20261201T170000
+DTEND;TZID=Europe/Paris:20261201T180000
+DTSTAMP:20261216T095155Z
+UID:547bb4f1347c1a6250cbc34978fc789d@strada-education.fr
+DESCRIPTION:mardi 1 décembre ⋅ 17h00 à 18h00\nTitre : Mot de la prépa
+  - Phase anticipée\nLieu : Live\nProfesseur : Capucine Toset
+LOCATION:Live (en ligne)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:18h00 - 19h30\nLive : Note de synthèse
+DTSTART;TZID=Europe/Paris:20270112T180000
+DTEND;TZID=Europe/Paris:20270112T193000
+DTSTAMP:20261216T095155Z
+UID:a4915c01ef8e97bb020777072c41a8c3@strada-education.fr
+DESCRIPTION:mardi 12 janvier ⋅ 18h00 à 19h30\nTitre : Séance inaugural
+ e\nLieu : Live\nProfesseur : Mathieu Violette
+LOCATION:Live (en ligne)
+END:VEVENT
+END:VCALENDAR
